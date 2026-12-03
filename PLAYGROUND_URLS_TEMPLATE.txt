@@ -1,0 +1,83 @@
+======================================================================
+THE LAST ALIBI — 34 READY ASSET URL TEMPLATES (CORS-ENABLED)
+======================================================================
+
+OPTION A: GITHUB PUBLIC REPO + JSDELIVR CDN (RECOMMENDED)
+Default template for DingedDong/the-last-alibi-assets (branch: main)
+(Replace "the-last-alibi-assets" below if you name your GitHub repo differently.)
+
+Base CDN URL:
+https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/
+
+----------------------------------------------------------------------
+READY-TO-PASTE PROMPT FOR GOOGLE PLAYGROUND (AFTER UPLOADING ASSETS)
+----------------------------------------------------------------------
+All 34 media assets (32 PNGs + 2 MP3s) are hosted at:
+https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/
+
+In constants.ts, define:
+const ASSET_BASE_URL = 'https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/';
+and prefix every 'assets/images/...' and 'assets/audio/...' path in ASSET_MANIFEST, DEFAULT_CONFIG.backgroundMusicUrl, DEFAULT_CONFIG.accusationMusicUrl, and AVAILABLE_MUSIC_TRACKS with ASSET_BASE_URL so the browser loads all images and MP3s via jsDelivr CDN with CORS.
+
+----------------------------------------------------------------------
+ALL 32 PNG IMAGE URLS (MATCHING ASSET_MANIFEST KEYS IN constants.ts)
+----------------------------------------------------------------------
+
+[Board & UI — 6 PNGs]
+- manor_board_bg:        https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/manor_board_bg.png
+- investigator_token:    https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/investigator_token.png
+- ui_suspect_marker:     https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ui_suspect_marker.png
+- ui_pocket_clock:       https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ui_pocket_clock.png
+- ui_magnifying_glass:   https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ui_magnifying_glass.png
+- ui_wax_seal:           https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ui_wax_seal.png
+
+[Manor Rooms — 9 PNGs]
+- room_master_bedroom:   https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_master_bedroom.png
+- room_library:          https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_library.png
+- room_private_study:    https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_private_study.png
+- room_conservatory:     https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_conservatory.png
+- room_grand_hall:       https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_grand_hall.png
+- room_ballroom:         https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_ballroom.png
+- room_kitchen:          https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_kitchen.png
+- room_wine_cellar:      https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_wine_cellar.png
+- room_security_office:  https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/room_security_office.png
+
+[Suspect Portraits — 7 PNGs]
+- suspect_clara_portrait:  https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_clara_portrait.png
+- suspect_victor_portrait: https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_victor_portrait.png
+- suspect_elias_portrait:  https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_elias_portrait.png
+- suspect_agnes_portrait:  https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_agnes_portrait.png
+- suspect_thomas_portrait: https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_thomas_portrait.png
+- suspect_evelyn_portrait: https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_evelyn_portrait.png
+- suspect_henry_portrait:  https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/suspect_henry_portrait.png
+
+[Evidence Items — 10 PNGs]
+- ev_apothecary_vial:    https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_apothecary_vial.png
+- ev_brass_master_key:   https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_brass_master_key.png
+- ev_charred_letter:     https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_charred_letter.png
+- ev_crystal_decanter:   https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_crystal_decanter.png
+- ev_encrypted_telegram: https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_encrypted_telegram.png
+- ev_forged_ledger:      https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_forged_ledger.png
+- ev_muddy_footprint:    https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_muddy_footprint.png
+- ev_pocket_watch:       https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_pocket_watch.png
+- ev_railway_blueprint:  https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_railway_blueprint.png
+- ev_silver_locket:      https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/images/ev_silver_locket.png
+
+----------------------------------------------------------------------
+ALL 2 MP3 AUDIO URLS (MATCHING constants.ts AUDIO PATHS)
+----------------------------------------------------------------------
+
+- bgm_investigation (midnight_study_chamber): https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/audio/bgm_investigation.mp3
+- bgm_accusation (the_final_deduction):       https://cdn.jsdelivr.net/gh/DingedDong/the-last-alibi-assets@main/assets/audio/bgm_accusation.mp3
+
+----------------------------------------------------------------------
+
+OPTION B: GITHUB PAGES
+Enable Settings -> Pages -> Deploy from main / (root), then use:
+https://DingedDong.github.io/the-last-alibi-assets/assets/images/<FILENAME>.png
+https://DingedDong.github.io/the-last-alibi-assets/assets/audio/<FILENAME>.mp3
+
+OPTION C: NETLIFY DROP (https://app.netlify.com/drop)
+Drag and drop this entire GitHub_Upload folder onto Netlify Drop (bundled _headers enables Access-Control-Allow-Origin: *):
+https://<SITE_NAME>.netlify.app/assets/images/<FILENAME>.png
+https://<SITE_NAME>.netlify.app/assets/audio/<FILENAME>.mp3

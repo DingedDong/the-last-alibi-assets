@@ -1,0 +1,16 @@
+/assets/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.png
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Content-Type: image/png
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.mp3
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Content-Type: audio/mpeg
+  Cache-Control: public, max-age=31536000, immutable
